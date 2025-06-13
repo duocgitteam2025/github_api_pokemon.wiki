@@ -38,7 +38,7 @@ Queremos construir:
 - Mejorar la documentación
 - Compartir ideas para nuevas funcionalidades
 
-## 📜 Licencia
+##  Licencia
 
 Este proyecto es de código abierto y está disponible para cualquier uso educativo. ¡Atrévete a usarlo en tus propios proyectos!
 
