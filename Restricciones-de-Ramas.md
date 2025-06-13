@@ -38,15 +38,3 @@ Este documento explica las reglas básicas para trabajar con ramas en nuestro pr
    - `feature/nueva-pantalla-login`  
    - `hotfix/correccion-api-pokemon`  
 3. Siempre sincroniza tu rama local antes de crear PRs  
-
-### 🔍 **Diagrama de Flujo**  
-```mermaid
-graph LR
-  main --> develop
-  develop --> feature
-  feature --> develop
-  develop --> release
-  release --> main
-  release --> develop
-  main --> hotfix
-  hotfix --> main
