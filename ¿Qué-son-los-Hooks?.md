@@ -1,13 +1,41 @@
-Los hooks son como asistentes automáticos que revisan tu trabajo cuando usas Git .
 
-🔍 Revisan tu código: Como un "corrector ortográfico" para programación.
 
-Ejemplo: Si dejas un error, te avisan antes de guardar.
+## ¿Qué son los Hooks?
+Son ayudantes automáticos que revisan tu trabajo cuando usas comandos de Git como `commit` o `push`. Actúan como asistentes que:
 
-🚦### frenan erroes ###  Frenan errores: Evitan que subas código roto a GitHub.
+-  Verifican que tu código no tenga errores
+-  Detienen operaciones si encuentran problemas
+-  Automatizan tareas aburridas
 
-Ejemplo: Si los tests fallan, el hook bloquea el push.
+## Los 3 Hooks Más Importantes
 
-🤖 Automatizan cosas aburridas:
+1. **pre-commit**  
+   - Se activa: Cuando escribes `git commit`  
+   - Función: Revisa tu código antes de guardar  
 
-Ejemplo: Envían un mensaje a Slack cuando guardas cambios.
+2. **pre-push**  
+   - Se activa: Cuando escribes `git push`  
+   - Función: Verifica que todo funcione antes de subir a GitHub  
+
+
+3. **post-commit**  
+   - Se activa: Después de hacer `git commit`  
+   - Función: Envía notificaciones automáticas  
+
+## ¿Dónde Están?
+En una carpeta oculta de tu proyecto llamada:  
+`.git/hooks/`
+
+## ¿Por Qué Son Útiles?
+- Para ti: Evitan que subas código con errores  
+- Para tu equipo: Mantienen el proyecto ordenado  
+- Para todos: Ahorran tiempo en revisiones manuales
+
+## Datos Curiosos
+🔹 Los hooks son solo archivos de texto normales  
+🔹 Puedes editarlos con cualquier editor de código  
+🔹 Git los ejecuta automáticamente cuando corresponda
+
+---
+
+💡 **Consejo:** Si un hook te da error, lee el mensaje en rojo que muestra. ¡Ahí te dice qué arreglar!
