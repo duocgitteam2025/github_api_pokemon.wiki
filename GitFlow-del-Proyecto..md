@@ -13,9 +13,27 @@ Cada tipo de rama tiene una función específica, permitiendo controlar versione
 
 - **📁 Organización clara:** Separa tareas de desarrollo, correcciones urgentes y lanzamientos.
 - **🤝 Colaboración segura:** Permite que múltiples desarrolladores trabajen sin interferencias.
-- **✅ Producción estable:** La rama `main` siempre está lista para ser desplegada.
+- **✅# Crear una nueva rama de funcionalidad
+git checkout develop
+git checkout -b feature/nueva-funcionalidad
+
+# Finalizar una funcionalidad
+git checkout develop
+git merge feature/nueva-funcionalidad
+git branch -d feature/nueva-funcionalidad
+
+# Crear una rama de release
+git checkout develop
+git checkout -b release/v1.2
+
+# Crear un hotfix desde producción
+git checkout main
+git checkout -b hotfix/correccion-urgente
+
+ Producción estable:** La rama `main` siempre está lista para ser desplegada.
 
 ---
+
 
 ### 🧭 Estructura de Ramas (Visión General)
 
@@ -36,21 +54,4 @@ graph TD
     R1 --> D
     R2 --> A
     R2 --> D
-
-# Crear una nueva rama de funcionalidad
-git checkout develop
-git checkout -b feature/nueva-funcionalidad
-
-# Finalizar una funcionalidad
-git checkout develop
-git merge feature/nueva-funcionalidad
-git branch -d feature/nueva-funcionalidad
-
-# Crear una rama de release
-git checkout develop
-git checkout -b release/v1.2
-
-# Crear un hotfix desde producción
-git checkout main
-git checkout -b hotfix/correccion-urgente
 
