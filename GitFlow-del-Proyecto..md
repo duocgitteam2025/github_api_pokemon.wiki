@@ -1,23 +1,23 @@
-##  GitFlow del Proyecto
+## 📝 Wiki: GitFlow del Proyecto
 
 ---
 
-###  ¿Qué es GitFlow en este proyecto?
+### ❓ ¿Qué es GitFlow en este proyecto?
 
 Este proyecto utiliza el flujo GitFlow para organizar el trabajo en equipo de forma eficiente y ordenada.  
 Cada tipo de rama tiene una función específica, permitiendo controlar versiones, trabajar en paralelo y mantener siempre una rama estable (`main`).
 
 ---
 
-###  ¿Por qué usamos este flujo?
+### 🏆 ¿Por qué usamos este flujo?
 
-- ** Organización clara:** Separa tareas de desarrollo, correcciones urgentes y lanzamientos.
-- ** Colaboración segura:** Permite que múltiples desarrolladores trabajen sin interferencias.
-- ** Producción estable:** La rama `main` siempre está lista para ser desplegada.
+- **📁 Organización clara:** Separa tareas de desarrollo, correcciones urgentes y lanzamientos.
+- **🤝 Colaboración segura:** Permite que múltiples desarrolladores trabajen sin interferencias.
+- **✅ Producción estable:** La rama `main` siempre está lista para ser desplegada.
 
 ---
 
-###  Estructura de Ramas (Visión General)
+### 🧭 Estructura de Ramas (Visión General)
 
 ```mermaid
 graph TD
@@ -36,6 +36,7 @@ graph TD
     R1 --> D
     R2 --> A
     R2 --> D
+
 
 ### Comandos Utiles
 
