@@ -36,3 +36,21 @@ graph TD
     R1 --> D
     R2 --> A
     R2 --> D
+
+# Crear una nueva rama de funcionalidad
+git checkout develop
+git checkout -b feature/nueva-funcionalidad
+
+# Finalizar una funcionalidad
+git checkout develop
+git merge feature/nueva-funcionalidad
+git branch -d feature/nueva-funcionalidad
+
+# Crear una rama de release
+git checkout develop
+git checkout -b release/v1.2
+
+# Crear un hotfix desde producción
+git checkout main
+git checkout -b hotfix/correccion-urgente
+
